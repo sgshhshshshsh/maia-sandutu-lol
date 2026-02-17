@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meme Click</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; background: #111; color: white; text-align: center; }
+    img { max-width: 90%; width: 400px; border-radius: 16px; cursor: pointer; transition: transform 0.2s ease; }
+    img:hover { transform: scale(1.05); }
+    .hint { font-size: 12px; opacity: 0.7; margin-top: 8px; }
+    .big-text { font-size: 64px; font-weight: bold; display: none; margin-top: 20px; }
+  </style>
+</head>
+<body>
+
+  <!-- Meme image -->
+  <img id="meme" src="https://api.memegen.link/images/doge/wow/such_meme.png" alt="meme" onclick="showText()" />
+
+  <div class="hint">click the image</div>
+
+  <div id="text" class="big-text">TU PUTI</div>
+
+  <script>
+    function showText() {
+      document.getElementById('text').style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
